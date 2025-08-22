@@ -1,0 +1,9 @@
+## ⚡ Requirements
+- Python 3.x  
+- Libraries:
+  - `pycryptodome`
+  - `sqlite3` (built-in in Python)
+
+Install dependencies:
+```bash
+pip install pycryptodome
